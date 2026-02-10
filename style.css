@@ -1,0 +1,62 @@
+@font-face {
+  font-family: "Lector";
+  font-style: normal;
+  src:
+    local("Lector"),
+    url("public/assets/fonts/LectorRegular.otf") format("opentype") tech(color-COLRv1),
+}
+
+@font-face {
+  font-family: "Lector";
+  font-style: oblique;
+  src:
+    local("Lector"),
+    url("public/assets/fonts/LectorItalic.otf") format("opentype") tech(color-COLRv1),
+}
+
+html, body {
+    /* width: 100vw; */
+    height: 100vh;
+    margin: 10px;
+    padding: 0;
+    font-family: Lector, serif;
+    font-size: 14px;
+}
+
+#t {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: scroll;
+    /* width: 50%; */
+}
+
+#contents {
+    display: flex;
+    flex: row;
+
+    div {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    
+}
+
+#exc-container {
+    display: grid;
+    align-items: start;
+    justify-content: center;
+    flex: 1;
+}
+.excerpt {
+        width: 450px;
+
+    }
+
+    .page-num {
+        /* position: sticky; */
+        /* left: 500px; */
+        transform: translate(500px, 44px), scaleX(1.5);
+
+    }
