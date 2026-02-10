@@ -3,7 +3,7 @@ const jar = {};
 
 function main() {
     
-    // loadContent("LA");
+    loadContent("LA");
 }
 
 function loadContent(t) {
