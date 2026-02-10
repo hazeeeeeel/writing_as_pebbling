@@ -3,7 +3,7 @@ const jar = {};
 
 function main() {
     
-    loadContent("LA");
+    // loadContent("LA");
 }
 
 function loadContent(t) {
@@ -17,7 +17,9 @@ function loadContent(t) {
         case "LA":
             title = "Little_Art";
             break;
-            default:
+        case "None":
+            break;
+        default:
             title = "Unknown";
     }
     if (title !== "Unknown") {
